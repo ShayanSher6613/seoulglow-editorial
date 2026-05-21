@@ -63,6 +63,8 @@
   --color-sidebar-ring: var(--sidebar-ring);
   --font-serif: 'Playfair Display', Georgia, serif;
   --font-sans: 'Inter', system-ui, sans-serif;
+  --color-peach: var(--peach);
+  --color-peach-soft: var(--peach-soft);
 }
 
 :root {
