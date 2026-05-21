@@ -2,6 +2,8 @@
 @source "../src";
 @import "tw-animate-css";
 
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
 @custom-variant dark (&:is(.dark *));
 
 /*
@@ -59,29 +61,34 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
+  --radius: 0.125rem;
+  /* SEOULGLOW palette */
+  --background: oklch(0.985 0.005 90);          /* #FBFBF9 cream */
+  --foreground: oklch(0.22 0.005 0);            /* #1A1A1A charcoal */
+  --card: oklch(0.97 0.008 80);                 /* warm card */
+  --card-foreground: oklch(0.22 0.005 0);
+  --popover: oklch(0.985 0.005 90);
+  --popover-foreground: oklch(0.22 0.005 0);
+  --primary: oklch(0.22 0.005 0);               /* deep charcoal */
+  --primary-foreground: oklch(0.985 0.005 90);
+  --secondary: oklch(0.93 0.02 40);             /* warm beige */
+  --secondary-foreground: oklch(0.22 0.005 0);
+  --muted: oklch(0.95 0.012 70);
+  --muted-foreground: oklch(0.45 0.015 40);
+  --accent: oklch(0.88 0.035 40);               /* #E8D7CD peach */
+  --accent-foreground: oklch(0.22 0.005 0);
+  --peach: oklch(0.88 0.035 40);
+  --peach-soft: oklch(0.94 0.02 40);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
+  --border: oklch(0.9 0.012 60);
+  --input: oklch(0.9 0.012 60);
+  --ring: oklch(0.45 0.015 40);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
